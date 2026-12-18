@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="tkRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#D4D4DC" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="tkArcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFB800"/>
+      <stop offset="100%" stop-color="#FF6B57"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#09090B"/>
+  <rect x="18" y="18" width="476" height="476" rx="110" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="4"/>
+  <circle cx="256" cy="256" r="176" fill="#101012" stroke="rgba(255,255,255,0.16)" stroke-width="3"/>
+  <circle cx="256" cy="256" r="154" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="14"/>
+  <circle cx="256" cy="256" r="154" fill="none" stroke="url(#tkRingGrad)" stroke-width="14" stroke-linecap="round" stroke-dasharray="720 968" transform="rotate(-90 256 256)"/>
+  <circle cx="256" cy="256" r="154" fill="none" stroke="url(#tkArcGrad)" stroke-width="14" stroke-linecap="round" stroke-dasharray="145 968" transform="rotate(140 256 256)"/>
+  <g stroke="#FFFFFF" stroke-linecap="round" opacity="0.72">
+    <line x1="256" y1="92" x2="256" y2="112" stroke-width="6"/>
+    <line x1="338" y1="114" x2="328" y2="131" stroke-width="4"/>
+    <line x1="398" y1="174" x2="381" y2="184" stroke-width="4"/>
+    <line x1="420" y1="256" x2="400" y2="256" stroke-width="6"/>
+    <line x1="398" y1="338" x2="381" y2="328" stroke-width="4"/>
+    <line x1="338" y1="398" x2="328" y2="381" stroke-width="4"/>
+    <line x1="256" y1="420" x2="256" y2="400" stroke-width="6"/>
+    <line x1="174" y1="398" x2="184" y2="381" stroke-width="4"/>
+    <line x1="114" y1="338" x2="131" y2="328" stroke-width="4"/>
+    <line x1="92" y1="256" x2="112" y2="256" stroke-width="6"/>
+    <line x1="114" y1="174" x2="131" y2="184" stroke-width="4"/>
+    <line x1="174" y1="114" x2="184" y2="131" stroke-width="4"/>
+  </g>
+  <line x1="256" y1="256" x2="256" y2="152" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+  <line x1="256" y1="256" x2="328" y2="210" stroke="#FFB800" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="256" cy="256" r="14" fill="#FFFFFF"/>
+  <circle cx="256" cy="256" r="6" fill="#09090B"/>
+</svg>
